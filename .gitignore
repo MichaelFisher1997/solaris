@@ -1,0 +1,29 @@
+# Dependencies, Vite/Bun caches and builds
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Test and browser output
+test-results/
+playwright-report/
+blob-report/
+coverage/
+.playwright/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.firecrawl/
+
+# Editors and OS metadata
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
